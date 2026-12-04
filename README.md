@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi there 👋 I'm Minas Katsis
+### Junior Data Analyst
 
-<!--
-**minask1998/minask1998** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### My Portfolio Projects:
 
-Here are some ideas to get you started:
+#### 1. [Bellabeat Wellness Case Study: Smart Device Usage & Marketing Strategy]
+* **Tools:** Excel, SQL Server (SSMS), Tableau Public
+* **Summary:** Analyzed smart device activity and sleep data (33 users) to uncover behavioral trends and deliver data-driven marketing recommendations for the Bellabeat App.
+* **Key Links:** [View Code & Report](https://github.com/minask1998/Bellabeat-Wellness-Case-Study) | [Interactive Tableau Dashboard](https://public.tableau.com:9443/views/BellabeatCaseStudySmartDeviceUsageMarketingStrategy/Dashboard1?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
+
+### 📫 Connect with Me
+* **LinkedIn:** [Minas Katsis](www.linkedin.com/in/minas-katsis-6a311b297)
