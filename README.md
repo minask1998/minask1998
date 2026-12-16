@@ -11,4 +11,4 @@
 
 
 ### 📫 Connect with Me
-* **LinkedIn:** [Minas Katsis](www.linkedin.com/in/minas-katsis)
+* **LinkedIn:** [Minas Katsis](https://www.linkedin.com/in/minas-katsis?utm_source=share_via&utm_content=profile&utm_medium=member_android)
